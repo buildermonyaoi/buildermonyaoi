@@ -14,7 +14,7 @@
  <details> 
 ⠀  <summary> people i like  </summary><br>
 <a href="https://github.com/starsour">@starsour</a> <a href="https://github.com/swoocket">@swoocket</a> <a href="https://github.com/teufeI">@teufel</a> <a href="https://github.com/xcryingchild">@xcryingchild</a><br>
-<a href="https://github.com/ritokac">@ritokac</a> <a href="https://github.com/heartrott">@heartrott</a> <a href="https://github.com/twilightcourtyard">@twilightcourtyard</a> <a href ="https://github.com/77crescentmoon">@77crescentmoon</a> ++ the ones i flw
+<a href="https://github.com/ritokac">@ritokac</a> <a href="https://github.com/heartrott">@heartrott</a> <a href="https://github.com/twilightcourtyard">@twilightcourtyard</a> <a href ="https://github.com/77crescentmoon">@77crescentmoon</a> hi <a href ="https://github.com/100bottlesofglue">@100bottlesofglue</a> ++ the ones i flw
 
 </details>
 
